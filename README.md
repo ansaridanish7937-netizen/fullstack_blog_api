@@ -8,8 +8,8 @@ Users can **register**, **log in**, and perform **full CRUD (Create, Read, Updat
 ## 🌐 Live Links & Test Credentials
 
 ### 🔗 Live Demo  
-**Frontend:** [https://frontend-blog-project.onrender.com/](https://frontend-blog-project.onrender.com/)  
-**Backend API:** [https://backend-blog-project-5lv7.onrender.com/](https://backend-blog-project-5lv7.onrender.com/)
+**Frontend:** [https://frontend-blog-api-0v39.onrender.com](https://frontend-blog-api-0v39.onrender.com)  
+**Backend API:** [https://fullstack-blog-api-ix0o.onrender.com/](https://fullstack-blog-api-ix0o.onrender.com/)
 
 ### 🧪 Test Credentials  
 You can log in using 
@@ -65,8 +65,8 @@ Follow these simple steps to run **TechnoVerse** locally 👇
 Clone the repository
 
 ```bash
-git clone https://github.com/Arito-cc/Technoverse.git
-cd Technoverse/server
+git clone https://github.com/ansaridanish7937-netizen/fullstack_blog_api
+cd fullstack_blog_api/server
 ```
 
 Install dependencies
@@ -152,8 +152,6 @@ To deploy your own version:
 
 ## 👨‍💻 Author  
 **Danish Ansari**  
-📧 [contact.abhishek.cc@gmail.com](mailto:contact.abhishek.cc@gmail.com)  
-🔗 [LinkedIn](https://www.linkedin.com/in/contactabhishekcc) | [GitHub](https://github.com/Arito-cc)  
 
 ---
 
